@@ -9,6 +9,7 @@ This profile is where I'll be uploading most of my projects, small to large. Sta
 - Adding to Handy
 - Going more in-depth on DSA (Leetcode / CF)
 - Bioengineering combined with ML for reducing pichia proteins
+- 3D based projects (donutty)
 ---
 Skills
  - Rust
